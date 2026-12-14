@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Corner Chair Barbershop</title>
+<meta name="description" content="Classic cuts, hot towel shaves and beard trims. Walk-ins welcome, appointments preferred.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#F6F7F9; --white:#fff; --ink:#14213D; --muted:#5B6578;
+  --red:#C8312B; --blue:#2F5D9B; --line:#DDE1E8;
+  --display:'Barlow Condensed','Arial Narrow',Arial,sans-serif;
+  --body:'Barlow',-apple-system,'Segoe UI',Roboto,Arial,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--body);color:var(--ink);background:var(--paper);line-height:1.6;font-size:17px}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+.wrap{max-width:1040px;margin:0 auto;padding:0 24px}
+h1,h2,h3{font-family:var(--display);font-weight:700;line-height:1.05;letter-spacing:.01em}
+
+/* nav */
+header{background:var(--white);border-bottom:1px solid var(--line)}
+nav{display:flex;align-items:center;justify-content:space-between;height:68px}
+.logo{font-family:var(--display);font-weight:700;font-size:26px;text-decoration:none}
+nav ul{display:flex;gap:28px;list-style:none;align-items:center}
+nav a{text-decoration:none;font-weight:500;font-size:16px}
+nav a:hover{color:var(--red)}
+.btn{display:inline-block;background:var(--red);color:#fff;padding:14px 28px;border-radius:4px;font-weight:600;text-decoration:none;transition:background .2s}
+.btn:hover{background:#a52620;color:#fff}
+.btn.small{padding:9px 18px;font-size:15px}
+.btn.ghost{background:transparent;color:var(--ink);border:2px solid var(--ink)}
+.btn.ghost:hover{background:var(--ink);color:#fff}
+
+/* hero */
+.hero{display:grid;grid-template-columns:1fr 150px;gap:56px;align-items:center;padding:88px 0}
+.hero h1{font-size:clamp(52px,8vw,92px);margin-bottom:22px}
+.hero p{font-size:20px;color:var(--muted);max-width:480px;margin-bottom:34px}
+.hero .actions{display:flex;gap:14px;flex-wrap:wrap}
+.pole{height:400px;border-radius:75px;border:6px solid var(--ink);background:
+  repeating-linear-gradient(-45deg,var(--red) 0 22px,var(--white) 22px 44px,var(--blue) 44px 66px,var(--white) 66px 88px);
+  background-size:125px 125px;animation:spin 5s linear infinite;box-shadow:inset 0 0 0 4px var(--white)}
+@keyframes spin{to{background-position:0 125px}}
+@media (prefers-reduced-motion:reduce){.pole{animation:none}}
+
+/* sections */
+section{padding:80px 0}
+.white{background:var(--white);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+h2{font-size:clamp(38px,5vw,52px);margin-bottom:12px}
+.lead{color:var(--muted);margin-bottom:44px;max-width:520px}
+
+/* services */
+.menu{list-style:none;max-width:680px}
+.menu li{display:flex;align-items:baseline;gap:14px;padding:20px 0;border-bottom:1px solid var(--line)}
+.menu li:first-child{border-top:1px solid var(--line)}
+.menu h3{font-size:28px}
+.menu .desc{display:block;font-family:var(--body);font-weight:400;font-size:15px;color:var(--muted);letter-spacing:0;margin-top:4px}
+.menu .price{margin-left:auto;font-family:var(--display);font-weight:700;font-size:28px;color:var(--red)}
+
+/* visit */
+.visit{display:grid;grid-template-columns:1fr 1fr;gap:56px}
+.hours{list-style:none}
+.hours li{display:flex;justify-content:space-between;padding:12px 0;border-bottom:1px solid var(--line)}
+.hours li span:last-child{font-weight:600}
+.visit address{font-style:normal;margin-bottom:22px;font-size:19px}
+.visit p{color:var(--muted);margin-bottom:26px}
+
+/* cta + footer */
+.cta{background:var(--ink);color:#fff;text-align:center}
+.cta p{color:#B9C2D3;margin:0 auto 30px;max-width:460px}
+footer{padding:28px 0;font-size:14px;color:var(--muted)}
+footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+
+@media (max-width:760px){
+  nav ul li:not(:last-child){display:none}
+  .hero{grid-template-columns:1fr;padding:56px 0}
+  .pole{display:none}
+  .visit{grid-template-columns:1fr;gap:40px}
+  section{padding:56px 0}
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <nav aria-label="Main">
+      <a class="logo" href="#top">Corner Chair</a>
+      <ul>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#visit">Visit</a></li>
+        <li><a class="btn small" href="tel:+15550123456">Book a cut</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <div class="wrap hero">
+    <div>
+      <h1>A sharp cut, done right.</h1>
+      <p>Classic cuts, hot towel shaves and beard trims in a relaxed neighborhood shop. Walk-ins welcome, appointments preferred.</p>
+      <div class="actions">
+        <a class="btn" href="tel:+15550123456">Book your chair</a>
+        <a class="btn ghost" href="#services">See prices</a>
+      </div>
+    </div>
+    <div class="pole" role="img" aria-label="Barber pole"></div>
+  </div>
+
+  <section class="white" id="services">
+    <div class="wrap">
+      <h2>Services and prices</h2>
+      <p class="lead">Every service includes a consultation and a clean finish.</p>
+      <ul class="menu">
+        <li><h3>Haircut<span class="desc">Scissor or clipper cut, styled to suit you</span></h3><span class="price">$35</span></li>
+        <li><h3>Skin fade<span class="desc">Tight blend with a razor finish</span></h3><span class="price">$40</span></li>
+        <li><h3>Hot towel shave<span class="desc">Straight razor, warm towels, aftershave balm</span></h3><span class="price">$35</span></li>
+        <li><h3>Beard trim<span class="desc">Shaped, lined up and conditioned</span></h3><span class="price">$20</span></li>
+        <li><h3>Cut and beard<span class="desc">Our most popular combination</span></h3><span class="price">$50</span></li>
+        <li><h3>Kids cut<span class="desc">Ages 12 and under</span></h3><span class="price">$25</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="visit">
+    <div class="wrap visit">
+      <div>
+        <h2>Opening hours</h2>
+        <ul class="hours">
+          <li><span>Monday to Friday</span><span>9am to 7pm</span></li>
+          <li><span>Saturday</span><span>9am to 5pm</span></li>
+          <li><span>Sunday</span><span>Closed</span></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Find us</h2>
+        <address>123 Main Street<br>Your City, ST 00000</address>
+        <p>Street parking out front. Call or text to book, or just walk in and we'll fit you in.</p>
+        <a class="btn" href="tel:+15550123456">Call (555) 012-3456</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta">
+    <div class="wrap">
+      <h2>Ready for a fresh cut?</h2>
+      <p>Pick a time that suits you and we'll have the chair ready.</p>
+      <a class="btn" href="tel:+15550123456">Book now</a>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>&copy; 2026 Corner Chair Barbershop</span>
+    <a href="https://instagram.com/" rel="noopener">Instagram</a>
+  </div>
+</footer>
+
+</body>
+</html>
